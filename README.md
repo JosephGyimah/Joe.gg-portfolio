@@ -7,15 +7,15 @@ A Next.js 16+ personal portfolio template built around a signature WebGL flow sh
 - ✅ **Next.js 16+** with App Router
 - ✅ **TypeScript** (strict mode)
 - ✅ **Tailwind CSS v4** with token-driven theming
-- ✅ **Dark Mode** via next-themes (class-based) with view-transition reveal
+- ✅ **Dark only** — a single dark palette in `app/globals.css`
 - ✅ **Motion** via motion/react with reduced-motion support
-- ✅ **WebGL Flow Shader** — aspect-correct circular fade baked into the fragment, theme-aware bg sync
+- ✅ **WebGL Flow Shader** — aspect-correct circular fade baked into the fragment
 - ✅ **Lenis Smooth Scroll** with anchor-link integration
 - ✅ **Portrait Morph** — hover-driven webp swap with magnetic cursor follow
 - ✅ **Polaroid Strip, Skills, Stack, Experience, Education** — co-located content sections for an `/about` route
 - ✅ **Projects Grid** — dribbble-style mockup cards with hover lift and image zoom
 - ✅ **Contact Card** — single-click copy email with hover content swap, embedded shader
-- ✅ **Animated Pill Nav** — spring-animated active indicator, hydration-safe theme toggle
+- ✅ **Animated Pill Nav** — spring-animated active indicator
 - ✅ **Site Frame** — fixed top/left/right rails with rounded inner corners
 - ✅ **SEO Ready** — metadata, Open Graph, Twitter cards, sitemap, robots
 - ✅ **Accessibility** — skip links, focus rings, ARIA labels, `prefers-reduced-motion` guards
@@ -23,7 +23,7 @@ A Next.js 16+ personal portfolio template built around a signature WebGL flow sh
 
 ## Sections Included
 
-- **Nav** — Fixed pill nav with spring-animated active indicator and hydration-safe theme toggle
+- **Nav** — Fixed pill nav with spring-animated active indicator
 - **Hero** — WebGL flow shader backdrop, two-line headline, morphing portrait, magnetic CTAs
 - **Projects** — Grid of dribbble-style project cards with hover lift, image zoom, and external links
 - **About** — Polaroid strip, skills grid, interactive Matter.js stack chips, expandable experience timeline, education list
@@ -89,9 +89,9 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 │   │   ├── hero-ctas.tsx            # Magnetic primary/secondary CTAs
 │   │   └── portrait-morph.tsx       # Hover-swap portrait with magnetic follow
 │   ├── layout/
-│   │   ├── nav.tsx                  # Pill nav with theme toggle
+│   │   ├── nav.tsx                  # Pill nav
 │   │   ├── page-backdrop.tsx        # Site-wide shader backdrop
-│   │   ├── providers.tsx            # Theme + smooth-scroll providers
+│   │   ├── providers.tsx            # Reduced-motion + smooth-scroll providers
 │   │   ├── skip-to-content.tsx      # Skip link for a11y
 │   │   └── smooth-scroll.tsx        # Lenis smooth-scroll wrapper
 │   ├── projects/
@@ -218,10 +218,9 @@ The template includes:
 - Skip-to-content link
 - Visible focus rings on all interactive elements
 - ARIA labels on toggles, social links, and the contact button
-- `prefers-reduced-motion` guards on the theme toggle view-transition
 - Shaders pause when offscreen and on tab hide
 - Proper heading hierarchy (single `<h1>` per page)
-- WCAG 2.1 AA contrast compliance in both themes
+- WCAG 2.1 AA contrast compliance
 
 ## Performance
 
