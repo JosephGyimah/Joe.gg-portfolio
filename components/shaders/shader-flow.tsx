@@ -138,12 +138,19 @@ export function ShaderFlow(props: ShaderFlowProps): ReactNode {
     const el = ref.current;
     if (!el) return;
 
-    const r = new Renderer({
-      dpr: Math.min(window.devicePixelRatio || 1, 0.75),
-      alpha: false,
-      antialias: false,
-      powerPreference: "high-performance",
-    });
+    // The Renderer constructor throws when WebGL is unavailable. The shader is
+    // decorative, so leave the plain background instead of crashing the page.
+    let r: Renderer;
+    try {
+      r = new Renderer({
+        dpr: Math.min(window.devicePixelRatio || 1, 0.75),
+        alpha: false,
+        antialias: false,
+        powerPreference: "high-performance",
+      });
+    } catch {
+      return;
+    }
     const gl = r.gl;
     gl.canvas.style.width = "100%";
     gl.canvas.style.height = "100%";

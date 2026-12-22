@@ -2,7 +2,6 @@ import type { ReactNode } from "react";
 
 import { Education } from "./education";
 import { Experience } from "./experience";
-import { Skills } from "./skills";
 import { Stack } from "./stack";
 import { FadeIn } from "@/components/ui/motion-primitives";
 
@@ -34,7 +33,6 @@ export function AboutSection(): ReactNode {
           <div className="flex flex-col gap-10">
             <Experience />
             <Education />
-            <Skills />
             <Stack />
           </div>
         </FadeIn>
