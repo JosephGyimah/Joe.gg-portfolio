@@ -4,13 +4,13 @@ export const siteConfig = {
   name: "Joseph Gyimah",
   description:
     "Software Engineer & Agentic Engineer building impactful software and exploring AI automation.",
-  url: "https://example.com",
+  url: "https://www.josephgyimah.me",
   ogImage: "/og-image.png",
   creator: "@JosephGyimahX",
   authors: [
     {
       name: "Joseph Gyimah",
-      url: "https://example.com",
+      url: "https://www.josephgyimah.me",
     },
   ],
   keywords: [
