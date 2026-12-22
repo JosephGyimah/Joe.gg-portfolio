@@ -18,6 +18,8 @@ const ENTRIES: Entry[] = [
     period: "2024 - Present",
     logoSrc: "/datamaker.png",
     highlights: [
+      "Built a fully offline voice assistant on a Raspberry Pi 5 (2026) that answers questions from PowerPoint training decks and shows the matching slides on a TV, using whisper.cpp, Qwen2.5-3B and Piper.",
+      "Made 120+ slides searchable (Python, SQLite FTS5) with voice navigation and speech auto-correction, deployed as a FastAPI kiosk that starts on boot.",
       "Developed a project management web app which was used to replace existing Excel workflows with 100+ users.",
       "Built automations for attendance and other internal tools.",
       "Collaborated with senior managers and project managers to learn more about teamwork and operations.",
