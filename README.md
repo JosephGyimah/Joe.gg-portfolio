@@ -12,7 +12,7 @@ A Next.js 16+ personal portfolio template built around a signature WebGL flow sh
 - ✅ **WebGL Flow Shader** — aspect-correct circular fade baked into the fragment
 - ✅ **Lenis Smooth Scroll** with anchor-link integration
 - ✅ **Portrait Morph** — hover-driven webp swap with magnetic cursor follow
-- ✅ **Polaroid Strip, Skills, Stack, Experience, Education** — co-located content sections for an `/about` route
+- ✅ **Polaroid Strip, Stack, Experience, Education** — co-located content sections for an `/about` route
 - ✅ **Projects Grid** — dribbble-style mockup cards with hover lift and image zoom
 - ✅ **Contact Card** — single-click copy email with hover content swap, embedded shader
 - ✅ **Animated Pill Nav** — spring-animated active indicator
@@ -26,7 +26,7 @@ A Next.js 16+ personal portfolio template built around a signature WebGL flow sh
 - **Nav** — Fixed pill nav with spring-animated active indicator
 - **Hero** — WebGL flow shader backdrop, two-line headline, morphing portrait, magnetic CTAs
 - **Projects** — Grid of dribbble-style project cards with hover lift, image zoom, and external links
-- **About** — Polaroid strip, skills grid, interactive Matter.js stack chips, expandable experience timeline, education list
+- **About** — Polaroid strip, interactive Matter.js stack chips, expandable experience timeline, education list
 - **Contact Card** — Embedded shader, copy-to-clipboard email, secondary social CTAs
 - **Page Backdrop** — Site-wide flow shader, mobile-attenuated, baked radial fade to background
 - **Skip-to-Content** — Keyboard-first accessibility entry point
@@ -78,7 +78,6 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 │   │   ├── education.tsx            # Education list with bordered logo squares
 │   │   ├── experience.tsx           # Expandable timeline with fade-mask collapse
 │   │   ├── polaroid-strip.tsx       # Tilted polaroid photos with dotted backs
-│   │   ├── skills.tsx               # Skills grid
 │   │   └── stack.tsx                # Matter.js physics-driven tech chips
 │   ├── contact/
 │   │   ├── contact-button.tsx       # Click-to-copy email button
@@ -135,7 +134,6 @@ The default `siteConfig.url` is `https://example.com` — replace it with your p
 All about-page content is co-located in its component file — there is no separate content directory.
 
 - `components/about/polaroid-strip.tsx` — image paths and captions
-- `components/about/skills.tsx` — skill list
 - `components/about/stack.tsx` — tech logos and physics chips
 - `components/about/experience.tsx` — roles, companies, dates, descriptions
 - `components/about/education.tsx` — schools, programs, dates
